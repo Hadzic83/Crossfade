@@ -1,0 +1,45 @@
+{
+  "Model": {
+    "Context": 131072,
+    "File": "Llama-3.2-3B-Instruct-Q5_K_M.gguf",
+    "Role": "You are a helpful writing assistant. Your output must contain only the requested information. Preambles, postambles, pleasantries, and task confirmations, are strictly prohibited.",
+    "URL": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q5_K_M.gguf?download=true"
+  },
+  "Query": {
+    "Extend Scene": "Below is a summary of my script, followed by the scene I am currently working on. Provide suggestions on how I can extend this scene by approximately {minutes} minutes.\n\n{summary}\n\n{scene}",
+    "Finish Scene": "Below is a summary of my script, followed by the scene I am currently working on. Provide suggestions on how I can finish this scene, with the target length of {minutes} and scene objective: {objective}.\n\n{summary}\n\n{scene}",
+    "Scene Feedback": "Below is a summary of my script, followed by the scene I am currently working on. Provide suggestions on how I can improve this scene.\n\n{summary}\n\n{scene}",
+    "Shorten Scene": "Below is a summary of my script, followed by the scene I am currently working on. Provide suggestions on how I can shorten this scene by approximately {minutes} minutes.\n\n{summary}\n\n{scene}",
+    "Summarise Scene": "Summarise the following scene, making it as short as possible while including details of important conversations and plot points.\n\n{scene}",
+    "Token Limit": "Your response to this query must be {maximum_size} tokens or less.\n\n{prompt}"
+  },
+  "Script": {
+    "Action Tags": [
+      "Action"
+    ],
+    "Character Tags": [
+      "Character"
+    ],
+    "Dialogue Tags": [
+      "Dialogue"
+    ],
+    "Heading Tags": [
+      "Heading"
+    ],
+    "Normal Tags": [
+      "Normal Text"
+    ],
+    "Parenthetical Tags": [
+      "Parenthetical"
+    ],
+    "Scene Tags": [
+      "Scene Heading"
+    ],
+    "Shot Tags": [
+      "Shot"
+    ],
+    "Transition Tags": [
+      "Transition"
+    ]
+  }
+}
